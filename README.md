@@ -187,8 +187,6 @@ analysis. A few examples:
 | "I absolutely love this product! It arrived earlier than expected and the quality exceeded my expectations." | Positive |
 | "The app keeps crashing every time I try to check out. I've lost two orders because of this bug." | Negative |
 | "Customer support was okay, they answered my question but took almost a day to respond." | Neutral |
-| "El producto llego roto y el servicio al cliente no responde mis correos." | Negative (Spanish) |
-| "支持团队反应很快，问题很快就解决了，非常满意。" | Positive (Chinese) |
 
 Load this file directly in the **Bulk Analysis** tab via "Upload file" to see the
 full dashboard in action.
